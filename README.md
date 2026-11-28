@@ -1,5 +1,9 @@
 # How AI Sees Numbers
 
+**[▶ Try it live](https://williankeller.github.io/neural-network-numbers/)**: draw a digit in your browser, no install needed.
+
+![Drawing a 3 and a 7 while the network's hidden neurons and connections light up and the prediction locks in](docs/demo.gif)
+
 A real-time neural network visualizer that lets you draw digits and watch an AI classify them — seeing every neuron fire, every connection light up, and every prediction form.
 
 This project was created as a study exercise to understand how neural networks work at a fundamental level — specifically how inputs, biases, and outputs interact to produce decisions, much like the building blocks behind large language models and other AI systems.
@@ -27,7 +31,7 @@ The network is a simple feedforward architecture (784 inputs → 64 hidden with 
 
 Open `index.html` in any browser. Draw on the 28×28 grid on the left. Watch the network think on the right.
 
-Hosted version: *[Add your GitHub Pages URL here]*
+Hosted version: [williankeller.github.io/neural-network-numbers](https://williankeller.github.io/neural-network-numbers/)
 
 ## Project Structure
 
@@ -139,4 +143,4 @@ Push to a GitHub repository and enable Pages from Settings → Pages → Source:
 
 ## License
 
-MIT
+[MIT](LICENSE)
